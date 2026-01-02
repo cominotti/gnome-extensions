@@ -1,0 +1,3 @@
+[submodule "gnome-ext-window-tracker"]
+	path = gnome-ext-window-tracker
+	url = git@github.com:cominotti/gnome-ext-window-tracker.git
